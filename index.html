@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>名片風水能量學 | 林詩明老師 | 開啟你的事業能量</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background: linear-gradient(135deg, #fafaf9 0%, #f5f5f4 100%);
+            overflow-x: hidden;
+        }
+        .serif {
+            font-family: 'Noto Serif TC', serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #0d9488 0%, #f59e0b 50%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gradient-text-gold {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 50%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .pulse-soft {
+            animation: pulse-soft 3s ease-in-out infinite;
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 0.8; }
+            50% { opacity: 1; }
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .energy-bg {
+            background-image: radial-gradient(circle at 1px 1px, rgba(13, 148, 136, 0.1) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="text-gray-800 energy-bg">
+
+    <!-- 導航欄 -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-teal-500 to-amber-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                        風
+                    </div>
+                    <span class="text-xl font-bold text-gray-800 tracking-wide">名片能量學</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-teal-600 transition-colors font-medium">風水奧秘</a>
+                    <a href="#course" class="text-gray-700 hover:text-teal-600 transition-colors font-medium">課程資訊</a>
+                    <a href="#teacher" class="text-gray-700 hover:text-teal-600 transition-colors font-medium">講師介紹</a>
+                </div>
+                <a href="https://lin.ee/P5TYN5k" target="_blank" class="bg-gradient-to-r from-teal-500 to-teal-600 text-white px-6 py-2 rounded-full font-medium hover:shadow-lg transform hover:scale-105 transition-all flex items-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    私訊諮詢
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- 動態背景 -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-teal-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 pulse-soft"></div>
+            <div class="absolute bottom-20 right-10 w-72 h-72 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 pulse-soft" style="animation-delay: 1s;"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 pulse-soft" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block px-4 py-2 bg-gradient-to-r from-teal-100 to-amber-100 text-teal-800 rounded-full text-sm font-semibold tracking-wide mb-6 border border-teal-200">
+                ✦ 建安學院認證講師 · 林詩明老師 ✦
+            </div>
+            <h1 class="text-5xl lg:text-7xl font-bold leading-tight serif mb-6">
+                一張名片<br>
+                <span class="gradient-text">改變你的事業能量</span>
+            </h1>
+            <p class="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto mb-8">
+                名片不只是聯絡方式，而是你「事業能量」的象徵。<br>
+                一張好名片，能幫你吸引貴人、建立信任；<br>
+                一張錯的名片，卻可能讓機會悄悄溜走。
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#course" class="bg-gradient-to-r from-teal-500 to-teal-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:shadow-xl transform hover:scale-105 transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="book-open" class="w-5 h-5"></i>
+                    探索課程
+                </a>
+                <a href="https://lin.ee/P5TYN5k" target="_blank" class="bg-white text-gray-800 border-2 border-amber-400 px-8 py-4 rounded-full font-bold text-lg hover:bg-amber-50 hover:border-amber-500 transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="sparkles" class="w-5 h-5 text-amber-500"></i>
+                    名片設計諮詢
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心價值 -->
+    <section id="about" class="py-20 bg-white/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl font-bold mb-4 serif gradient-text">名片背後的能量密碼</h2>
+                <p class="text-gray-600 text-lg">從風水角度看懂名片對事業的深遠影響</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl text-center hover:shadow-xl transition-all transform hover:-translate-y-2 scroll-reveal border-t-4 border-pink-400">
+                    <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-pink-600 rounded-full flex items-center justify-center text-white mx-auto mb-6 shadow-lg">
+                        <i data-lucide="heart" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800">桃花人緣</h3>
+                    <p class="text-gray-600">透過名片色彩與布局，增強人際關係與貴人運，讓合作機會自然來臨，拉近你與客戶的距離。</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl text-center hover:shadow-xl transition-all transform hover:-translate-y-2 scroll-reveal border-t-4 border-amber-400" style="transition-delay: 0.1s;">
+                    <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full flex items-center justify-center text-white mx-auto mb-6 shadow-lg">
+                        <i data-lucide="coins" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800">財富豐盛</h3>
+                    <p class="text-gray-600">調整名片風水布局，開啟金流通道，創造輕而易舉的豐盛收入，讓財富能量流向你。</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl text-center hover:shadow-xl transition-all transform hover:-translate-y-2 scroll-reveal border-t-4 border-teal-400" style="transition-delay: 0.2s;">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-400 to-teal-600 rounded-full flex items-center justify-center text-white mx-auto mb-6 shadow-lg">
+                        <i data-lucide="trending-up" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800">事業高升</h3>
+                    <p class="text-gray-600">優化名片事業宮位，提升專業形象與客戶信任，助力職場順遂，看出你的工作狀態。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 老師介紹（無照片版） -->
+    <section id="teacher" class="py-20 bg-gradient-to-b from-white to-teal-50/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 scroll-reveal">
+                <div class="inline-block px-4 py-2 bg-amber-100 text-amber-800 rounded-full text-sm font-semibold mb-4">
+                    建安學院認證講師
+                </div>
+                <h2 class="text-4xl font-bold serif text-gray-800 mb-4">林詩明 老師</h2>
+                <p class="text-xl text-teal-600 font-medium">20年業務實戰經驗 · 300+張開運名片設計 · 創造百萬收入奇蹟</p>
+            </div>
+
+            <div class="glass-card rounded-3xl p-8 md:p-12 shadow-xl scroll-reveal">
+                <div class="space-y-6 text-gray-700 leading-relaxed text-lg">
+                    <p>
+                        從事業務工作將近20年的林詩明老師，在第一次接觸名片風水課程時，深感不可思議——<span class="text-teal-600 font-semibold">「名片竟然可以看出工作狀態！」</span>
+                    </p>
+                    <p>
+                        帶著眼見為憑的精神，他檢視了超過300張名片，發現與課堂所學完全吻合。從此開始鑽研名片風水設計，至今已為上百位客戶設計專屬開運名片。
+                    </p>
+                    <p>
+                        許多客戶回饋，調整名片後不僅業績提升，更帶來意想不到的好運。林老師自己也見證了奇蹟——<span class="text-amber-600 font-bold">調整名片後帶來超過百萬以上的收入</span>，真正體會到「輕而易舉，無為而不無為」的境界。
+                    </p>
+                    <p>
+                        因應各地學員高度學習意願，林老師在台北、新竹、台中、高雄等地進行名片風水實務課程，分享名片風水課程中的規則與自己實務上的設計經驗，收到學員們很好的回饋！
+                    </p>
+                </div>
+                
+                <div class="mt-8 pt-8 border-t border-gray-200">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="text-center p-4 bg-teal-50 rounded-xl">
+                            <p class="font-bold text-3xl text-teal-600">20年</p>
+                            <p class="text-sm text-gray-600">業務實戰經驗</p>
+                        </div>
+                        <div class="text-center p-4 bg-amber-50 rounded-xl">
+                            <p class="font-bold text-3xl text-amber-600">300+</p>
+                            <p class="text-sm text-gray-600">風水名片設計</p>
+                        </div>
+                        <div class="text-center p-4 bg-purple-50 rounded-xl">
+                            <p class="font-bold text-3xl text-purple-600">4城市</p>
+                            <p class="text-sm text-gray-600">巡迴授課</p>
+                        </div>
+                        <div class="text-center p-4 bg-pink-50 rounded-xl">
+                            <p class="font-bold text-3xl text-pink-600">100%</p>
+                            <p class="text-sm text-gray-600">學員好評</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 text-center">
+                    <p class="text-gray-600 italic text-lg">
+                        「我的使命是讓更多家人們能夠體驗輕而易舉的感覺，設計專屬於自己現況最好的名片！」
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 課程資訊 -->
+    <section id="course" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl font-bold mb-4 serif gradient-text">名片風水實務課程</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    從理論到實作，學會為自己與他人設計開運名片，開啟事業新境界
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- 上午課程 -->
+                <div class="glass-card rounded-3xl p-8 hover:shadow-2xl transition-all scroll-reveal border-l-4 border-teal-500">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-teal-600">
+                            <i data-lucide="sun" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">上午時段</p>
+                            <h3 class="text-2xl font-bold text-gray-800">名片風水理論基礎</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">用一張名片看出你的工作狀態。名片，不只是聯絡方式，而是你「事業能量」的象徵。</p>
+                    <ul class="space-y-4 mb-6">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-semibold text-gray-800">名片的風水象徵與能量影響</span>
+                                <p class="text-sm text-gray-600 mt-1">深入了解名片如何影響你的事業運勢與人際關係</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-semibold text-gray-800">如何判斷一張名片的風水吉凶</span>
+                                <p class="text-sm text-gray-600 mt-1">學會辨識名片中的能量流動與配置優劣</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-semibold text-gray-800">改善名片風水的關鍵要素</span>
+                                <p class="text-sm text-gray-600 mt-1">掌握提升事業運勢的核心調整技巧</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="bg-teal-50 p-4 rounded-xl border border-teal-100">
+                        <p class="text-sm text-teal-800">
+                            <span class="font-bold">適合對象：</span>想提升個人運勢、了解風水基礎的初學者
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 下午課程 -->
+                <div class="glass-card rounded-3xl p-8 hover:shadow-2xl transition-all scroll-reveal border-l-4 border-amber-500" style="transition-delay: 0.1s;">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-600">
+                            <i data-lucide="laptop" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">下午時段</p>
+                            <h3 class="text-2xl font-bold text-gray-800">名片實務設計教學</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">理論與實作並行！教學員如何運用設計軟體來設計符合風水布局的開運名片。</p>
+                    <ul class="space-y-4 mb-6">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-semibold text-gray-800">風水名片的版面設計原則</span>
+                                <p class="text-sm text-gray-600 mt-1">Illustrator、Canva、CorelDRAW 等軟體操作教學</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-semibold text-gray-800">名片實作設計</span>
+                                <p class="text-sm text-gray-600 mt-1">從概念到完成作品，設計專屬於自己的開運名片</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-semibold text-gray-800">設計案例解析</span>
+                                <p class="text-sm text-gray-600 mt-1">學習成功的名片範例，掌握實戰技巧</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="bg-amber-50 p-4 rounded-xl border border-amber-100">
+                        <p class="text-sm text-amber-800">
+                            <span class="font-bold">適合對象：</span>想發展副業、成為名片設計師的進階學員
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 課程價值主張 -->
+            <div class="mt-12 glass-card rounded-3xl p-8 md:p-12 text-center scroll-reveal bg-gradient-to-br from-white to-teal-50 border border-teal-100">
+                <h3 class="text-3xl font-bold mb-6 serif text-gray-800">學會這項技能，創造無限可能</h3>
+                <p class="text-gray-600 mb-8 max-w-3xl mx-auto text-lg">
+                    不用在外花大錢改名片和風水，我們教大家自己學會幫助自己及身邊的人改命造運，<br>
+                    也可透過這個方式增加收入，是個聰明的好方法！
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://meet-1350.com.tw/mycourse/lucky-business-card/5664/" target="_blank" class="bg-gradient-to-r from-teal-500 to-teal-600 text-white px-10 py-4 rounded-full font-bold text-lg hover:shadow-xl transform hover:scale-105 transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="external-link" class="w-5 h-5"></i>
+                        前往建安學院報名
+                    </a>
+                    <a href="https://lin.ee/P5TYN5k" target="_blank" class="bg-white text-gray-800 border-2 border-amber-400 px-10 py-4 rounded-full font-bold text-lg hover:bg-amber-50 hover:border-amber-500 transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="help-circle" class="w-5 h-5 text-amber-500"></i>
+                        課程相關諮詢
+                    </a>
+                </div>
+                <div class="mt-6 flex flex-wrap justify-center gap-4 text-sm text-gray-500">
+                    <span class="flex items-center gap-1"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i> 適合13歲以上</span>
+                    <span class="flex items-center gap-1"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i> 請攜帶筆電或平板</span>
+                    <span class="flex items-center gap-1"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i> 附軟體教學</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服務項目 -->
+    <section class="py-20 bg-gradient-to-b from-white to-amber-50/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl font-bold mb-4 serif gradient-text">專業服務項目</h2>
+                <p class="text-gray-600">除了課程教學，我們也提供以下專業服務</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-6 rounded-2xl text-center hover:shadow-xl transition-all scroll-reveal group hover:border-teal-300 border border-transparent">
+                    <div class="w-14 h-14 bg-gradient-to-br from-teal-400 to-teal-600 rounded-full flex items-center justify-center text-white mx-auto mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                        <i data-lucide="palette" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">名片設計</h3>
+                    <p class="text-gray-600 text-sm">客製化開運名片設計，結合個人命理與產業屬性</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center hover:shadow-xl transition-all scroll-reveal group hover:border-amber-300 border border-transparent" style="transition-delay: 0.1s;">
+                    <div class="w-14 h-14 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full flex items-center justify-center text-white mx-auto mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                        <i data-lucide="presentation" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">企業講座</h3>
+                    <p class="text-gray-600 text-sm">受邀至企業分享名片風水與個人品牌能量學</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center hover:shadow-xl transition-all scroll-reveal group hover:border-purple-300 border border-transparent" style="transition-delay: 0.2s;">
+                    <div class="w-14 h-14 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center text-white mx-auto mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                        <i data-lucide="users" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">團隊培訓</h3>
+                    <p class="text-gray-600 text-sm">培養名片風水設計團隊，傳承專業技能</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center hover:shadow-xl transition-all scroll-reveal group hover:border-pink-300 border border-transparent" style="transition-delay: 0.3s;">
+                    <div class="w-14 h-14 bg-gradient-to-br from-pink-400 to-pink-600 rounded-full flex items-center justify-center text-white mx-auto mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                        <i data-lucide="search" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">名片健檢</h3>
+                    <p class="text-gray-600 text-sm">現有名片能量分析與改善建議諮詢</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-teal-500/10 via-amber-500/10 to-purple-500/10"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 scroll-reveal">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 serif text-gray-800 leading-tight">
+                準備好讓您的名片<br>
+                <span class="gradient-text">散發正面能量了嗎？</span>
+            </h2>
+            <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+                無論是想學習技能、設計名片，或是邀約講座，<br>
+                都歡迎透過 LINE 與我聯繫
+            </p>
+            <a href="https://lin.ee/P5TYN5k" target="_blank" class="inline-flex items-center gap-3 bg-gradient-to-r from-teal-500 to-teal-600 text-white px-12 py-5 rounded-full font-bold text-xl hover:shadow-2xl transform hover:scale-105 transition-all pulse-soft">
+                <i data-lucide="message-circle" class="w-8 h-8"></i>
+                加入 LINE 官方帳號
+            </a>
+            <p class="mt-6 text-gray-500 text-sm">
+                立即諮詢 · 開啟你的事業能量
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-teal-400 to-amber-500 rounded-full flex items-center justify-center text-white font-bold text-sm">
+                            風
+                        </div>
+                        <span class="text-lg font-bold text-gray-800">名片能量學</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        傳承建安學院智慧，透過名片風水幫助更多人創造事業奇蹟，實現輕而易舉的豐盛人生。
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">快速連結</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#about" class="hover:text-teal-600 transition-colors">風水奧秘</a></li>
+                        <li><a href="#course" class="hover:text-teal-600 transition-colors">課程資訊</a></li>
+                        <li><a href="#teacher" class="hover:text-teal-600 transition-colors">講師介紹</a></li>
+                        <li><a href="https://meet-1350.com.tw" target="_blank" class="hover:text-teal-600 transition-colors">建安學院</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">聯絡方式</h4>
+                    <a href="https://lin.ee/P5TYN5k" target="_blank" class="flex items-center gap-2 text-gray-600 hover:text-teal-600 transition-colors mb-2">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>LINE 官方帳號</span>
+                    </a>
+                    <p class="text-sm text-gray-500 mt-4">
+                        歡迎企業邀約、課程諮詢、名片設計委託
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-center text-sm text-gray-500">
+                <p>&copy; 2026 林詩明老師 · 名片風水能量學 · 建安學院認證講師</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 初始化 Lucide 圖標
+        lucide.createIcons();
+
+        // 滾動顯示動畫
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
+
+        // 導航欄滾動效果
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/90', 'backdrop-blur-md', 'shadow-sm');
+            } else {
+                navbar.classList.remove('bg-white/90', 'backdrop-blur-md', 'shadow-sm');
+            }
+        });
+
+        // 平滑滾動
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
